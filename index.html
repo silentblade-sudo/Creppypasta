@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="obshiy.css">
+    <title>Крипипаста — Архив Теней</title>
+</head>
+<body>
+    <div class="shadows">
+        <div class="shadow" style="width: 300px; height: 300px; top: 10%; left: 5%;"></div>
+        <div class="shadow" style="width: 400px; height: 400px; bottom: 20%; right: 10%;"></div>
+    </div>
+
+    <div class="header">
+        <div class="skull" onclick="playLaugh()">💀</div>
+        <h1>АРХИВ ТЕНЕЙ</h1>
+        <p>Хроники Крипипасты • Дневники Прокси • Легенды</p>
+    </div>
+
+    <header>
+        <div class="burger-menu" id="burgerMenu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </header>
+
+    <!-- Боковая панель -->
+    <div class="sidebar" id="sidebar">
+        <div class="sidebar-content">
+            <h3>Тёмный архив</h3>
+            <ul>
+                <li><a href="page3.html">Сообщества</a></li>
+                <li><a href="page2.html">Новые персонажи</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Оверлей (затемнение) -->
+    <div class="overlay" id="overlay"></div>
+
+    <div class="container">
+
+    <div class="nav">
+        <a href="#" onclick="showSection('stories')">Истории</a>
+        <a href="#" onclick="showSection('diary')">Дневник</a>
+        <a href="#" onclick="showSection('characters')">Персонажи</a>
+        <a href="#" onclick="showSection('gallery')">Галерея</a>
+        <a href="page3.html" onclick="showSection('new persona')">Сообщества</a>
+    </div>
+
+    <div class="container">
+        <!-- Секция историй -->
+        <div id="stories-section" class="section active">
+            <h2 style="color: var(--blood); font-size: 2.5em; text-align: center; margin-bottom: 40px;">
+                ✦ ИСТОРИИ ✦
+            </h2>
+            <h3><a href="page2.html">появились новые персонажи, нажми чтобы узнать о них</a></h3>
+            <div class="stories-grid" id="stories-grid"></div>
+        </div>
+
+        <!-- Секция дневника -->
+        <div id="diary-section" class="section" style="display: none;">
+            <div class="diary">
+                <h2>✎ ДНЕВНИК ПРОКСИ</h2>
+                <div id="diary-entries"></div>
+                
+                <form class="diary-form" id="diaryForm">
+                    <input type="text" id="entryTitle" placeholder="Заголовок записи..." required>
+                    <textarea id="entryContent" rows="5" placeholder="Твои мысли, прокси..." required></textarea>
+                    <button type="submit">✎ ОСТАВИТЬ ЗАПИСЬ</button>
+                </form>
+            </div>
+        </div>
+
+        <!-- Секция персонажей -->
+        <div id="characters-section" class="section" style="display: none;">
+            <h2 style="color: var(--blood); font-size: 2.5em; text-align: center; margin-bottom: 40px;">
+                ✦ ПЕРСОНАЖИ ✦
+            </h2>
+            <div class="characters" id="characters-grid"></div>
+        </div>
+
+        <!-- Секция галереи -->
+        <div id="gallery-section" class="section" style="display: none;">
+            <h2 style="color: var(--blood); font-size: 2.5em; text-align: center; margin-bottom: 40px;">
+                ✦ ГАЛЕРЕЯ УЖАСА ✦
+            </h2>
+            <div class="gallery" id="gallery-grid"></div>
+        </div>
+
+        <!-- Секция ритуалов -->
+        <div id="rituals-section" class="section" style="display: none;">
+            <div class="victim-counter">
+                <div class="victim-number" id="victimCount">0</div>
+                <div>ДУШ ПРИЗВАНО</div>
+            </div>
+            
+            <div class="diary" style="text-align: center;">
+                <h2>⚡ РИТУАЛ ПРИЗЫВА ⚡</h2>
+                <p style="margin: 20px 0;">Нажми на кнопку, если готов встретиться с Тенью...</p>
+                <button class="curse-button" onclick="performRitual()">ВЫЗВАТЬ ТЕНЬ</button>
+                <p style="color: var(--text-dim); margin-top: 20px; font-size: 0.9em;">
+                    * Ты понимаешь, что делаешь? *
+                </p>
+            </div>
+        </div>
+        
+        <!-- Секция персонажей -->
+        <div id="persona" class="section" style="display: none;">
+            <h2 style="color: var(--blood); font-size: 2.5em; text-align: center; margin-bottom: 40px;">
+                ✦ НОВЫЕ ПЕРСОНАЖИ ✦
+            </h2>
+            <div class="characters" id="new-persona"></div>
+        </div>
+
+    <!-- Модальное окно -->
+    <div class="modal" id="storyModal">
+        <div class="modal-content">
+            <span class="modal-close" onclick="closeModal()">&times;</span>
+            <div class="modal-title" id="modalTitle"></div>
+            <div class="modal-text" id="modalText"></div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <div class="footer-text">
+            <p>✦ Ты вошёл в Архив Теней по своей воле ✦</p>
+            <p>Некоторые истории лучше не рассказывать вслух...</p>
+        </div>
+        <div class="footer-signature">
+            ☠ Creepypasta Archive ☠
+        </div>
+    </div>
+    <script src="script.js"></script>
+    <script src="sidebar.js"></script>
+</body>
+</html>

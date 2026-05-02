@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style3.css">
+    <link rel="stylesheet" href="obshiy.css">
+    <title>Архив тёмных обсуждений</title>
+</head>
+<body>
+    <header>
+        <div class="burger-menu" id="burgerMenu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </header>
+
+    <!-- Боковая панель -->
+    <div class="sidebar" id="sidebar">
+        <div class="sidebar-content">
+            <h3>Тёмный архив</h3>
+            <ul>
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="page2.html">Новые персонажи</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Оверлей (затемнение) -->
+    <div class="overlay" id="overlay"></div>
+
+    <div class="container">
+        <div class="comments-section">
+            <div class="comments-header">
+                <h2 class="comments-title" style="margin-bottom: 0;">Обсуждение</h2>
+                <div>
+                    <button id="clear-all-comments" class="clear-all-btn">✖ Очистить всё</button>
+                </div>
+            </div>
+
+            <!-- ===== КОНТЕЙНЕР ДЛЯ КОММЕНТАРИЕВ ===== -->
+            <div id="comments-list" class="comments-list"></div>
+
+            <div class="add-comment">
+                <h3>Оставить комментарий</h3>
+                <input type="text" id="comment-author" placeholder="Твоё имя..." maxlength="30" class="comment-input">
+                <div class="char-counter">
+                    <span id="comment-char-count">0</span>/500 символов
+                </div>
+                <textarea id="comment-text" rows="3" placeholder="Твоё сообщение..." maxlength="500" class="comment-textarea"></textarea>
+                <button id="submit-comment" class="submit-comment-btn">✧ Отправить ✧</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script3.js"></script>
+    <script src="sidebar.js"></script>
+</body>
+</html>
